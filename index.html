@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자기계발 베스트셀러 500 · Scribd 서재</title>
+<meta name="description" content="자기계발 10개 분야 베스트셀러 500권 — Scribd(Everand) 구독으로 바로 읽고 듣는 전자책·오디오북 목록">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ec;--paper:#fffdf9;--ink:#1d1a16;--mute:#7a7268;--line:#e6dfd3;--accent:#1f6f5c;--accent2:#e2683c;--chip:#efe8dc;--shadow:0 1px 2px rgba(40,30,20,.06),0 6px 18px rgba(40,30,20,.06)}
+@media (prefers-color-scheme:dark){:root{--bg:#141311;--paper:#1d1b18;--ink:#efe9df;--mute:#a59c90;--line:#2f2b26;--accent:#5cc3a6;--accent2:#ff9466;--chip:#2a2622;--shadow:none}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header.hero{padding:42px 0 18px}
+.kicker{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-family:Fraunces,"Noto Sans KR",serif;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.12;margin:.3rem 0 .6rem;font-weight:800}
+h1 em{font-style:normal;color:var(--accent2)}
+.lead{color:var(--mute);max-width:760px;margin:0}
+.stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
+.stat b{display:block;font-size:1.5rem;font-family:Fraunces,serif}
+.stat span{font-size:.78rem;color:var(--mute)}
+nav.cats{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0}
+.catrow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.catrow::-webkit-scrollbar{display:none}
+.cat{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 13px;font-size:.88rem;cursor:pointer;color:var(--ink);font-family:inherit;white-space:nowrap}
+.cat small{color:var(--mute);margin-left:4px}
+.cat.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cat.on small{color:inherit;opacity:.7}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.tools input,.tools select{font-family:inherit;font-size:.92rem;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.tools input{flex:1 1 220px}
+.catinfo{margin:22px 0 6px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.catinfo h2{margin:0;font-size:1.35rem}
+.catinfo p{margin:2px 0 0;color:var(--mute);font-size:.9rem}
+.prog{min-width:220px}
+.bar{height:8px;background:var(--chip);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.prog small{color:var(--mute);font-size:.78rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:18px;margin:14px 0 40px}
+.book{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative}
+.cover{aspect-ratio:3/4;background:var(--chip);position:relative;display:block;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover.sq img{object-fit:contain;background:#222}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:18px 14px;background:linear-gradient(160deg,var(--accent),#123c33);color:#fff}
+.ph b{font-family:Fraunces,"Noto Sans KR",serif;font-size:1.02rem;line-height:1.25}
+.ph span{font-size:.72rem;opacity:.85;margin-top:8px}
+.pend{background:#fff3d6;color:#6b4a00;border:1px solid #f1d48a;border-radius:10px;padding:9px 12px;font-size:.84rem;margin-top:8px}
+@media (prefers-color-scheme:dark){.pend{background:#3a2f12;color:#f6dc9a;border-color:#5a4a1d}}
+.rank{position:absolute;top:8px;left:8px;background:rgba(20,18,15,.82);color:#fff;font-weight:700;font-size:.78rem;padding:3px 8px;border-radius:8px}
+.badge{position:absolute;top:8px;right:8px;font-size:.72rem;padding:3px 7px;border-radius:8px;background:rgba(255,255,255,.9);color:#222}
+.meta{padding:10px 11px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.meta h3{font-size:.92rem;margin:0;line-height:1.3}
+.meta .au{font-size:.8rem;color:var(--mute)}
+.stars{font-size:.75rem;color:var(--accent2);letter-spacing:1px}
+.links{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.links a{font-size:.75rem;text-decoration:none;padding:5px 8px;border-radius:7px;background:var(--chip);border:1px solid transparent}
+.links a.p{background:var(--accent);color:#fff}
+.links a:hover{border-color:var(--accent)}
+.st{display:flex;gap:4px;margin-top:6px}
+.st button{flex:1;white-space:nowrap;font-family:inherit;font-size:.7rem;padding:5px 2px;border-radius:7px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer}
+.st button.on[data-s="want"]{background:#f6d36b;color:#3b2f00;border-color:#f6d36b}
+.st button.on[data-s="reading"]{background:#7fb6f0;color:#06203d;border-color:#7fb6f0}
+.st button.on[data-s="done"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.empty{padding:50px 0;text-align:center;color:var(--mute)}
+.note{font-size:.82rem;color:var(--mute);border-top:1px solid var(--line);padding:22px 0 40px;line-height:1.7}
+.tbtn{font-family:inherit;font-size:.85rem;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+@media (max-width:520px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.meta h3{font-size:.85rem}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <div class="kicker">DAINEDU · Scribd Library</div>
+  <h1>자기계발 베스트셀러 <em id="total">500</em>권,<br>Scribd 구독으로 바로 읽기</h1>
+  <p class="lead">10개 분야별로 많이 팔리고 많이 읽힌 자기계발 도서 50권씩을 모았습니다. Scribd 구독(전자책·오디오북 서비스 Everand 포함)에 등록이 확인된 책은 표지를 누르면 바로 Scribd 도서 페이지가 열립니다.</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<nav class="cats">
+  <div class="wrap">
+    <div class="catrow" id="catrow"></div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="제목·저자 검색 (예: habit, Holiday, money)">
+      <select id="fmt"><option value="">전체 형식</option><option value="v">Scribd 확인 완료</option><option value="b">전자책 있음</option><option value="a">오디오북 있음</option></select>
+      <select id="stf"><option value="">내 서재: 전체</option><option value="want">읽을 책</option><option value="reading">읽는 중</option><option value="done">완독</option><option value="none">표시 안 함</option></select>
+      <select id="sort"><option value="rank">베스트셀러 순</option><option value="rating">평점 순</option><option value="title">제목 순</option></select>
+      <button class="tbtn" id="exp">내 서재 내보내기</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="catinfo">
+    <div><h2 id="ctitle"></h2><p id="cdesc"></p></div>
+    <div class="prog"><div class="bar"><i id="pbar"></i></div><small id="ptext"></small></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="note">
+    <b>이용 안내</b><br>
+    · 순위는 분야별로 판매량·추천 목록(NYT, Amazon, Goodreads 등)에서 꾸준히 상위에 오른 책을 기준으로 편집했습니다. ‘확인 완료’ 분야는 Scribd에 실제 등록된 책만 골라 실었고, ‘확인 대기’ 분야는 Scribd 검색으로 연결됩니다.<br>
+    · <b>📖 전자책</b> / <b>🎧 오디오북</b> 링크는 Scribd 구독 계정으로 로그인하면 바로 열립니다. 국가·시기에 따라 일부 도서는 열람이 제한될 수 있습니다.<br>
+    · <b>🔎 Scribd</b>는 같은 제목의 요약·노트 문서를 Scribd에서 검색합니다.<br>
+    · ‘읽고 싶음·읽는 중·완독’ 표시는 이 브라우저에만 저장됩니다.<br>
+    · 이 사이트는 도서 링크 목록이며 책 내용을 담거나 배포하지 않습니다. 표지 이미지는 Scribd에서 불러옵니다.<br><br>
+    다인에듀 · 후안샘 · <span id="upd"></span>
+  </div>
+</main>
+
+<script src="data/books.js"></script>
+<script>
+const CATS=window.SD_CATS, BOOKS=window.SD_BOOKS;
+const DESC={habits:"작은 습관, 시간 관리, 집중과 몰입 — 하루를 설계하는 책",mindset:"성장 마인드셋, 그릿, 스토아 철학 — 흔들리지 않는 마음의 근육",leadership:"팀을 움직이는 리더십, 조직 문화, 코칭과 피드백",comm:"대화·설득·협상, 경청과 공감, 관계와 경계 세우기",money:"돈의 심리, 저축과 투자, 경제적 자유를 위한 기본기",psych:"감정 이해, 자존감, 불안과 상처 회복의 심리학",happy:"행복의 과학, 마음챙김, 단순하게 사는 지혜",thinking:"판단과 결정, 학습법, 창의성과 아이디어",career:"커리어 설계, 창업과 마케팅, 세일즈와 성공 습관",health:"수면·영양·운동·장수 — 몸과 뇌를 위한 웰빙"};
+const $=s=>document.querySelector(s);
+let cur=localStorage.getItem('sd_cat')||CATS[0].key;
+let ST={};try{ST=JSON.parse(localStorage.getItem('sd_status')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('sd_status',JSON.stringify(ST))}catch(e){}};
+const img=b=>b.img?('https://imgv2-'+b.img.replace('|','.scribdassets.com/img/')+'/0?v=1'):'';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function stars(r){if(!r)return'';const f=Math.round(r*2)/2;let s='';for(let i=1;i<=5;i++)s+=f>=i?'★':(f>=i-.5?'⯪':'☆');return s+' '+r.toFixed(1)}
+function renderCats(){
+  const all={key:'all',ko:'전체',icon:'📚'};
+  $('#catrow').innerHTML=[all,...CATS].map(c=>{const L=c.key==='all'?BOOKS:BOOKS.filter(b=>b.c===c.key);const ok=L.every(b=>b.v);return `<button class="cat${c.key===cur?' on':''}" data-k="${c.key}">${c.icon} ${c.ko}<small>${L.length}${c.key!=='all'&&!ok?' · 확인 대기':''}</small></button>`}).join('');
+  document.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{cur=b.dataset.k;try{localStorage.setItem('sd_cat',cur)}catch(e){};renderCats();render();window.scrollTo({top:$('nav.cats').offsetTop,behavior:'smooth'})});
+}
+function stats(){
+  const nb=BOOKS.filter(b=>b.b).length, na=BOOKS.filter(b=>b.a).length, done=BOOKS.filter(b=>ST[b.id]==='done').length;
+  $('#total').textContent=BOOKS.length;
+  $('#stats').innerHTML=`<div class="stat"><b>${CATS.length}</b><span>분야</span></div><div class="stat"><b>${BOOKS.length}</b><span>도서</span></div><div class="stat"><b>${BOOKS.filter(b=>b.v).length}</b><span>Scribd 확인 완료</span></div><div class="stat"><b>${nb}</b><span>전자책</span></div><div class="stat"><b>${na}</b><span>오디오북</span></div><div class="stat"><b>${done}</b><span>내가 완독</span></div>`;
+}
+function render(){
+  const q=$('#q').value.trim().toLowerCase(), f=$('#fmt').value, sf=$('#stf').value, so=$('#sort').value;
+  let L=BOOKS.filter(b=>cur==='all'||b.c===cur);
+  const scope=L.slice();
+  if(q)L=L.filter(b=>(b.t+' '+b.au).toLowerCase().includes(q));
+  if(f)L=L.filter(b=>b[f]);
+  if(sf)L=L.filter(b=>sf==='none'?!ST[b.id]:ST[b.id]===sf);
+  if(so==='rating')L.sort((x,y)=>(y.r||0)-(x.r||0)||x.rk-y.rk);else if(so==='title')L.sort((x,y)=>x.t.localeCompare(y.t));else L.sort((x,y)=>cur==='all'?(x.rk-y.rk||CATS.findIndex(c=>c.key===x.c)-CATS.findIndex(c=>c.key===y.c)):x.rk-y.rk);
+  const c=CATS.find(c=>c.key===cur);
+  $('#ctitle').textContent=c?`${c.icon} ${c.ko} 베스트셀러 ${scope.length}`:`📚 전체 ${scope.length}권`;
+  $('#cdesc').innerHTML=esc(c?`${c.en} — ${DESC[c.key]||''}`:'10개 분야 전체 목록입니다. 분야 버튼으로 좁혀 보세요.')+(c&&scope.some(b=>!b.v)?'<div class="pend">이 분야는 Scribd 등록 확인 작업이 아직 끝나지 않았습니다. 지금은 베스트셀러 50권 목록과 Scribd 검색 링크로 제공되며, 확인이 끝나면 표지와 바로가기 링크로 바뀝니다.</div>':'');
+  const d=scope.filter(b=>ST[b.id]==='done').length;
+  $('#pbar').style.width=(scope.length?d/scope.length*100:0)+'%';
+  $('#ptext').textContent=`완독 ${d} / ${scope.length} · 읽는 중 ${scope.filter(b=>ST[b.id]==='reading').length} · 읽을 책 ${scope.filter(b=>ST[b.id]==='want').length}`;
+  if(!L.length){$('#grid').innerHTML='<div class="empty">조건에 맞는 책이 없습니다.</div>';return}
+  $('#grid').innerHTML=L.map(b=>{
+    const srch=`https://www.scribd.com/search?query=${encodeURIComponent(b.t+' '+b.au.split(' & ')[0])}`;
+    const main=b.v?(b.b?`https://www.scribd.com/book/${b.b}`:`https://www.scribd.com/audiobook/${b.a}`):srch;
+    const sq=b.v&&!b.b;
+    const ci=CATS.find(x=>x.key===b.c);
+    const cov=b.img?`<img loading="lazy" src="${img(b)}" alt="${esc(b.t)} 표지" onerror="this.style.display='none'">`:`<div class="ph"><b>${esc(b.t)}</b><span>${esc(b.au)}</span></div>`;
+    const badge=b.v?(b.b&&b.a?'📖🎧':b.b?'📖':'🎧'):'확인 대기';
+    return `<article class="book">
+      <a class="cover${sq?' sq':''}" href="${main}" target="_blank" rel="noopener">${cov}<span class="rank">${cur==='all'?ci.icon+' ':''}#${b.rk}</span><span class="badge">${badge}</span></a>
+      <div class="meta"><h3>${esc(b.t)}</h3><div class="au">${esc(b.au)}</div><div class="stars">${stars(b.r)}</div>
+      <div class="links">${b.b?`<a class="p" href="https://www.scribd.com/book/${b.b}" target="_blank" rel="noopener">📖 전자책</a>`:''}${b.a?`<a class="p" href="https://www.scribd.com/audiobook/${b.a}" target="_blank" rel="noopener">🎧 오디오북</a>`:''}<a href="${srch}" target="_blank" rel="noopener">🔎 Scribd 검색</a></div>
+      <div class="st">${[['want','읽을 책'],['reading','읽는 중'],['done','완독']].map(([k,l])=>`<button data-id="${b.id}" data-s="${k}" class="${ST[b.id]===k?'on':''}">${l}</button>`).join('')}</div>
+      </div></article>`}).join('');
+  document.querySelectorAll('.st button').forEach(x=>x.onclick=()=>{const id=x.dataset.id,s=x.dataset.s;ST[id]=ST[id]===s?undefined:s;if(!ST[id])delete ST[id];save();render();stats()});
+}
+$('#exp').onclick=()=>{const rows=[['분야','순위','제목','저자','상태','링크']];BOOKS.filter(b=>ST[b.id]).forEach(b=>rows.push([CATS.find(c=>c.key===b.c).ko,b.rk,b.t,b.au,{want:'읽을 책',reading:'읽는 중',done:'완독'}[ST[b.id]],b.b?`https://www.scribd.com/book/${b.b}`:`https://www.scribd.com/audiobook/${b.a}`]));if(rows.length<2){alert('아직 표시한 책이 없습니다.');return}const csv='﻿'+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='my_selfdev_books.csv';a.click()};
+['#q','#fmt','#stf','#sort'].forEach(s=>$(s).addEventListener('input',render));
+if(cur!=='all'&&!CATS.find(c=>c.key===cur))cur=CATS[0].key;
+$('#upd').textContent='목록 기준일 '+(window.SD_DATE||'');
+renderCats();stats();render();
+</script>
+</body>
+</html>
